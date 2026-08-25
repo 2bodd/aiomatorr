@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Phone, AlertCircle, UserX, Zap, Shield, Target, MapPin, Focus } from 'lucide-react';
+import { Phone, Clock, MessageSquare } from 'lucide-react';
 import { useNavigation } from '@/utils/useNavigation';
 import { motion } from 'framer-motion';
 
@@ -60,8 +60,8 @@ function FlipCard({ icon: Icon, title, description, solution, iconColor, gradien
           <div className="relative z-10 h-full flex flex-col justify-center">
             <div className="bg-emerald-500/10 rounded-xl p-6 border border-emerald-500/20">
               <div className="flex items-center gap-2 mb-4">
-                <Zap className="w-5 h-5 text-emerald-400" />
-                <h4 className="text-emerald-400 text-xl font-semibold">Our Solution</h4>
+                <Phone className="w-5 h-5 text-emerald-400" />
+                <h4 className="text-emerald-400 text-xl font-semibold">How AIOMATOR Helps</h4>
               </div>
               <p className="text-gray-300 leading-relaxed">
                 {solution}
@@ -80,27 +80,27 @@ export default function ProblemSolution() {
   const cards: FlipCardProps[] = [
     {
       icon: Phone,
-      title: "Endless Questions",
-      description: "Your inbox is flooded 24/7 with product questions, order updates, and pet advice. Time vanishes into an endless support cycle.",
-      solution: "Our AI handles 83% of inquiries instantly, providing accurate product info and pet care advice 24/7. Reclaim your time while delivering better service.",
+      title: "Missed Calls & Messages",
+      description: "Your team is on job sites. Website inquiries pile up unanswered. Visitors leave without contacting you.",
+      solution: "Your AI receptionist answers immediately, responds to questions about your services, and captures contact information automatically—24/7.",
       iconColor: "bg-red-500/20 text-red-500",
       gradientFrom: "from-red-500/20",
       gradientTo: "to-orange-500/20"
     },
     {
-      icon: AlertCircle,
-      title: "Lost Sales",
-      description: "Every delayed response sends another customer to Chewy or PetSmart. Your competition never sleeps.",
-      solution: "Convert browsers into buyers with instant responses and smart product recommendations. Capture sales 24/7, even at 3 AM.",
+      icon: Clock,
+      title: "After-Hours Inquiries",
+      description: "Service calls come in evenings and weekends. By the time you respond, the customer has called a competitor.",
+      solution: "Your AI receptionist works around the clock. Website visitors get answers immediately, any time, any day—no missed opportunities.",
       iconColor: "bg-blue-500/20 text-blue-500",
       gradientFrom: "from-blue-500/20",
       gradientTo: "to-purple-500/20"
     },
     {
-      icon: UserX,
-      title: "Staff Burnout",
-      description: "The endless cycle of hiring, training, and replacing support staff drains your resources and energy.",
-      solution: "Replace unreliable staff with AI that never calls in sick, never quits, and gets smarter every day. Cut costs while improving service.",
+      icon: MessageSquare,
+      title: "Repetitive Questions",
+      description: "Questions about your service area, pricing, emergency availability, and common problems repeat constantly.",
+      solution: "Configure your AI with your company information once. It answers the same questions thousands of times without getting tired.",
       iconColor: "bg-amber-500/20 text-amber-500",
       gradientFrom: "from-amber-500/20",
       gradientTo: "to-red-500/20"
@@ -112,7 +112,7 @@ export default function ProblemSolution() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-32">
           <h2 className="text-6xl sm:text-7xl font-bold tracking-tight text-white mb-16">
-            Overwhelmed with 24/7 Customer Support Requests?
+            HVAC Companies Face a Real Problem
           </h2>
           
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto">
@@ -122,98 +122,62 @@ export default function ProblemSolution() {
           </div>
         </div>
 
-        {/* Results Section */}
+        {/* The AIOMATOR Solution */}
         <div className="text-center mb-32">
           <h2 className="text-6xl sm:text-7xl font-bold tracking-tight text-white mb-16">
-            <span className="bg-gradient-to-r from-primary-400 to-secondary-400 text-transparent bg-clip-text">
-              What Could You Do With 40+ Extra Hours Per Month?
+            <span className="bg-gradient-to-r from-blue-400 to-blue-600 text-transparent bg-clip-text">
+              Your Team Works on Jobs. Your AI Receptionist Works on Leads.
             </span>
           </h2>
           
           <div className="text-xl text-gray-300 max-w-3xl mx-auto mb-16 space-y-6">
-            <p>What if you could…</p>
+            <p>AIOMATOR is built specifically for HVAC companies.</p>
             <ul className="list-none space-y-4">
-              <li>– Launch that new product line?</li>
-              <li>– Spend more time with family?</li>
-              <li>– Finally get a full night's sleep?</li>
+              <li>– Answers common HVAC questions accurately</li>
+              <li>– Understands service requests (cooling, heating, emergency, maintenance)</li>
+              <li>– Qualifies leads by capturing contact info and service needs</li>
+              <li>– Hands off to your team when human involvement is appropriate</li>
             </ul>
-            <p className="text-green-400">→ All while boosting sales in the background.</p>
-          </div>
-
-          {/* Results Table */}
-          <div className="max-w-3xl mx-auto">
-            <div className="inline-flex items-center justify-center px-6 py-3 rounded-full bg-blue-500/10 border border-blue-500/20 text-blue-400 mb-12">
-              <Zap className="w-5 h-5 mr-3" />
-              How AI Can Improve Your Store
-            </div>
-
-            <div className="overflow-hidden rounded-xl border border-gray-800 mb-16">
-              <div className="divide-y divide-gray-800">
-                {/* Table Headers */}
-                <div className="grid grid-cols-3 text-base md:text-lg">
-                  <div className="bg-gray-900/30 p-6 font-medium text-gray-300">Metric</div>
-                  <div className="bg-gray-900/30 p-6 font-medium text-gray-300">Before AI</div>
-                  <div className="bg-gray-900/30 p-6 font-medium text-gray-300">After AI</div>
-                </div>
-                {/* Row 1 */}
-                <div className="grid grid-cols-3 text-base md:text-lg">
-                  <div className="p-6 font-medium text-white">Response Time</div>
-                  <div className="p-6 text-red-400">Several Hours</div>
-                  <div className="p-6 text-green-400">Under a Minute</div>
-                </div>
-                {/* Row 2 */}
-                <div className="grid grid-cols-3 text-base md:text-lg">
-                  <div className="p-6 font-medium text-white">Monthly Sales</div>
-                  <div className="p-6 text-red-400">Inconsistent</div>
-                  <div className="p-6 text-green-400">Steadily Increasing</div>
-                </div>
-                {/* Row 3 */}
-                <div className="grid grid-cols-3 text-base md:text-lg">
-                  <div className="p-6 font-medium text-white">Support Costs</div>
-                  <div className="p-6 text-red-400">Too High</div>
-                  <div className="p-6 text-green-400">Significantly Lower</div>
-                </div>
-              </div>
-            </div>
+            <p className="text-blue-400 pt-4">Your team focuses on installations and repairs. Your AI receptionist focuses on leads.</p>
           </div>
         </div>
 
-        {/* Why Choose Us Section */}
+        {/* Why It Works */}
         <div>
           <h2 className="text-6xl sm:text-7xl font-bold tracking-tight text-white text-center mb-16">
-            Why Pet Stores Choose Us
+            Why AIOMATOR Works for HVAC
           </h2>
           
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
-            <div className="p-10 rounded-2xl bg-gray-900/50 border border-primary-500/20 hover:border-primary-500/40 transition-all duration-300">
-              <Shield className="w-14 h-14 text-green-400 mb-6" />
-              <h3 className="text-3xl font-bold tracking-tight mb-6">100% RISK-FREE GUARANTEE</h3>
+            <div className="p-10 rounded-2xl bg-gray-900/50 border border-blue-500/20 hover:border-blue-500/40 transition-all duration-300">
+              <Phone className="w-14 h-14 text-blue-400 mb-6" />
+              <h3 className="text-3xl font-bold tracking-tight mb-6">Always Available</h3>
               <p className="text-gray-300 text-lg">
-                If our AI doesn't help you save time and boost sales in the first 30 days, you don't pay a penny. No risk, just results.
+                Your website never turns away a customer. Questions answered at 2 AM, on Sunday, during storms—whenever someone visits your site.
               </p>
             </div>
 
-            <div className="p-10 rounded-2xl bg-gray-900/50 border border-primary-500/20 hover:border-primary-500/40 transition-all duration-300">
-              <Target className="w-14 h-14 text-green-400 mb-6" />
-              <h3 className="text-3xl font-bold tracking-tight mb-6">PROVEN RESULTS</h3>
+            <div className="p-10 rounded-2xl bg-gray-900/50 border border-blue-500/20 hover:border-blue-500/40 transition-all duration-300">
+              <MessageSquare className="w-14 h-14 text-blue-400 mb-6" />
+              <h3 className="text-3xl font-bold tracking-tight mb-6">Understands Your Business</h3>
               <p className="text-gray-300 text-lg">
-                40% more sales, 83% less support work, and happier customers — all within your first month. Backed by real data.
+                Configure your service area, typical response times, pricing approach, and common questions. Your AI learns your business.
               </p>
             </div>
 
-            <div className="p-10 rounded-2xl bg-gray-900/50 border border-primary-500/20 hover:border-primary-500/40 transition-all duration-300">
-              <MapPin className="w-14 h-14 text-green-400 mb-6" />
-              <h3 className="text-3xl font-bold tracking-tight mb-6">LOCAL SUPPORT</h3>
+            <div className="p-10 rounded-2xl bg-gray-900/50 border border-blue-500/20 hover:border-blue-500/40 transition-all duration-300">
+              <Clock className="w-14 h-14 text-blue-400 mb-6" />
+              <h3 className="text-3xl font-bold tracking-tight mb-6">Captures Real Leads</h3>
               <p className="text-gray-300 text-lg">
-                We're not a faceless overseas agency. You can voice note us, call us, or meet us if you're nearby. Real human support, powered by cutting-edge AI.
+                Collects visitor contact information and their specific service request. Your team gets qualified leads, not random inquiries.
               </p>
             </div>
 
-            <div className="p-10 rounded-2xl bg-gray-900/50 border border-primary-500/20 hover:border-primary-500/40 transition-all duration-300">
-              <Focus className="w-14 h-14 text-green-400 mb-6" />
-              <h3 className="text-3xl font-bold tracking-tight mb-6">PET INDUSTRY EXPERTS</h3>
+            <div className="p-10 rounded-2xl bg-gray-900/50 border border-blue-500/20 hover:border-blue-500/40 transition-all duration-300">
+              <Phone className="w-14 h-14 text-blue-400 mb-6" />
+              <h3 className="text-3xl font-bold tracking-tight mb-6">Works Alongside Your Team</h3>
               <p className="text-gray-300 text-lg">
-                Our AI is trained specifically for pet stores. From nutrition advice to product recommendations, we know your business.
+                Not a replacement. Your AI handles first contact. Your team handles the work. Better lead flow, same business model.
               </p>
             </div>
           </div>
