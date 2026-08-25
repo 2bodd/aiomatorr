@@ -8,11 +8,11 @@ export default function Hero() {
     <HeroGeometric 
       title1="Your website should never miss"
       title2="another HVAC lead."
-      subtitle={<>Handle <span style={{ color: '#00FFAB' }}>83% of customer questions in just 9 seconds</span> — no more missed sales, no more late-night replies.</>}
+      subtitle={<>AIOMATOR installs a 24/7 AI receptionist that answers visitor questions, qualifies service requests, and captures leads—while your team is on jobs or off the clock.</>}
       bulletPoints={[
-        "AIOMATOR installs a 24/7 AI receptionist on your site",
-        "it answers visitor questions, figures out what service they need",
-        "captures their contact info any time your team is on a job or off the clock."
+        "Answer common HVAC questions instantly, anytime",
+        "Understand what service a visitor is looking for",
+        "Capture contact info automatically for follow-up",
       ]}
       ctaButton={{
         mainText: "Try the Live AI Receptionist",
